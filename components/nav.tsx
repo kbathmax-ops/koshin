@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { REVOPS_HOST } from "@/lib/revops-host";
+import { DreamsLock } from "@/components/dreams-lock";
 
 const MAIN_URL = "https://kbathmax.com";
 
@@ -130,6 +131,8 @@ export function Nav() {
           {menuOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
         </button>
       </div>
+
+      {!onRevopsHost && <DreamsLock />}
 
       {/* Mobile dropdown */}
       {menuOpen && (
