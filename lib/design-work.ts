@@ -45,6 +45,24 @@ export const designWork: DesignProject[] = [
     }],
   },
   {
+    id: "wave-function-ventures",
+    category: "branding",
+    name: "Wave Function Ventures Concept",
+    href: "https://wavefunction-concept.vercel.app",
+    role: "Homepage redesign (concept)",
+    year: "2026",
+    description:
+      "An unsolicited homepage concept for Wave Function Ventures, a pre-seed fund backing deep tech in aerospace, defense, energy and robotics. The hero is one halftone scene built from two portfolio companies: an Airship Industries airship in the sky and an AndrenaM sensor buoy on the water. A serif headline sits inside the image, and the portfolio logos scroll underneath.",
+    tagline: "A deep tech venture capital homepage concept.",
+    shots: [{
+      src: "/design/wavefunction-concept-hero.jpg",
+      alt: "Wave Function Ventures concept: serif headline beside a halftone airship over the sea, with a sensor buoy floating below",
+      label: "Homepage concept",
+      width: 1600,
+      height: 900,
+    }],
+  },
+  {
     id: "way",
     category: "product",
     hidden: true,
