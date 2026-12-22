@@ -12,7 +12,7 @@ const POINTS = [
   'Solo travelled 9 countries in my summers',
 ];
 
-const CURRENTLY = "Deferred Queen's University for a year, rebranding VC firms & startups and creating content";
+const CURRENTLY = 'Rebranding VC firms & startups and creating content';
 
 export function StoryHero() {
   const [pointsOpen, setPointsOpen] = useState(false);
